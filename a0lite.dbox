@@ -15,7 +15,7 @@
 DBOX_IMAGE=python:alpine
 DBOX_INIT=(
     "apk update --no-cache"
-    "pip install --upgrade pip"
-    "pip install a0lite"
+    "pip install --root-user-action=ignore --upgrade pip"
+    "pip install --root-user-action=ignore a0lite"
 )
 DBOX_EXEC="a0lite"
