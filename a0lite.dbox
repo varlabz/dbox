@@ -13,8 +13,12 @@
 #   DBOX_EXEC=<cmd>          # default command for `dbox -e` with no args (optional)
 
 DBOX_IMAGE=python:alpine
+DBOX_MOUNT=(
+#    "$HOME/.config/a0lite:/root/.a0lite:rw"
+)
 DBOX_INIT=(
     "apk update --no-cache"
+    "apk add --no-cache bash"
     "pip install --root-user-action=ignore --upgrade pip"
     "pip install --root-user-action=ignore a0lite"
 )
